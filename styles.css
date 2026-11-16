@@ -6,4 +6,23 @@ body {
   background-color: white;
   color: black;
   font-family: Verdana;
+  margin:0;
+}
+.sec{
+  padding: 5dvh 2.5dvw;
+  min-height:100dvh;
+  width:100dvw;
+}
+.gray{
+  background-color: rgb(212, 202, 192);
+}
+#home{
+  display:flex;
+  justify-content:space-evenly;
+}
+#homeleft{
+  min-height:80dvh;
+  display:flex;
+  flex-direction:column;
+  justify-content: space-between;
 }
