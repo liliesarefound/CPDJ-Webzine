@@ -11,7 +11,7 @@ body {
 .sec{
   padding: 5dvh 2.5dvw;
   min-height:100dvh;
-  width:100dvw;
+  width:95dvw;
 }
 .gray{
   background-color: #ececec;
@@ -20,6 +20,9 @@ body {
 #home{
   position:relative;
   text-align:center;
+}
+#home h1{
+  font-size:40px;
 }
 #homehead{
   position:absolute;
@@ -55,10 +58,36 @@ body {
 }
 .hiusec{
   width:25dvw;
-  height:50dvh;
+  
+}
+.hiusec img{
+  width:25dvw;
+  margin-bottom:3dvh;
+}
+.hiutxt{
+  height:20dvh;
   border:black solid 1px;
   border-radius:10px;
   padding: 1dvh 1dvh;
+
+}
+/* 78 */
+
+/* PRIVACY AND SECURITY Page */
+#passec{
+  margin:auto;
+  width:78dvw;
+  background-color:white;
+  border-radius:15px;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  border: black solid 1px;
+  padding:1dvh 1dvw;
+  height:50dvh;
+}
+.pascat{
+  font-weight: bold;
 }
 
 /* 
