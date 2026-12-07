@@ -14,8 +14,54 @@ body {
   width:100dvw;
 }
 .gray{
-  background-color: rgb(212, 202, 192);
+  background-color: #ececec;
 }
+/* HOME page */
+#home{
+  position:relative;
+  text-align:center;
+}
+#homehead{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+}
+/* ABOUT Page */
+#about{
+  display:flex;
+  flex-direction: row;
+  
+}
+#aboutleft{
+  width:35dvw;
+}
+#about-right{
+  display:flex;
+  align-items:center;
+  margin:auto;
+  width:60dvw;
+}
+#abtimg{
+  width:60dvw;
+  border-radius:15px;
+}
+
+/* HOW ITS USED page */
+#hiucont{
+  display:flex;
+  flex-direction:row;
+  justify-content: space-around;
+}
+.hiusec{
+  width:25dvw;
+  height:50dvh;
+  border:black solid 1px;
+  border-radius:10px;
+  padding: 1dvh 1dvh;
+}
+
+/* 
 #home{
   display:flex;
   justify-content:space-evenly;
@@ -25,4 +71,4 @@ body {
   display:flex;
   flex-direction:column;
   justify-content: space-between;
-}
+} */
