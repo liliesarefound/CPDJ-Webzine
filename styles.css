@@ -24,6 +24,9 @@ body {
 #home h1{
   font-size:40px;
 }
+#home img{
+  max-width: 95dvw;
+}
 #homehead{
   position:absolute;
   top:50%;
@@ -34,10 +37,23 @@ body {
 #about{
   display:flex;
   flex-direction: row;
+  justify-content: space-between;
   
 }
+h2{
+  font-size:67px;
+}
+#about p{
+  font-size:20px;
+}
+#about li{
+  font-size:20px;
+  /* line-height:30px; */
+  margin-bottom:20px
+}
 #aboutleft{
-  width:35dvw;
+  margin:0 auto;
+  width:25dvw;
 }
 #about-right{
   display:flex;
@@ -51,22 +67,29 @@ body {
 }
 
 /* HOW ITS USED page */
+#hiu h3{
+  font-size:27px;
+}
+#hiu p{
+  font-size:20px;
+}
 #hiucont{
   display:flex;
   flex-direction:row;
   justify-content: space-around;
 }
 .hiusec{
-  width:25dvw;
+  width:40dvw;
   
 }
 .hiusec img{
-  width:25dvw;
-  margin-bottom:3dvh;
+  width:35dvw;
+  margin:auto;
+  margin-bottom:1.5dvh;
 }
 .hiutxt{
   height:20dvh;
-  border:black solid 1px;
+  /* border:black solid 1px; */
   border-radius:10px;
   padding: 1dvh 1dvh;
 
@@ -85,11 +108,52 @@ body {
   border: black solid 1px;
   padding:1dvh 1dvw;
   height:50dvh;
-}
-.pascat{
+} 
+.pascat{ 
   font-weight: bold;
 }
+.pasdes{
+  max-width:60dvw;
+  line-height: 25px;
+  
+}
 
+/* SYSTEMIC BIAS */
+
+/* PROS AND CONS */
+#pc h2{
+  text-align:center;
+  margin-bottom:10dvh;
+  margin-top:10dvh;
+}
+#pc h3{
+  font-size:33px;
+}
+#pc li{
+  margin-bottom:15px;
+  font-size:20px;
+}
+#pccont{
+  display:flex;
+  flex-direction:row;
+  justify-content: space-evenly;
+
+}
+.pcsec{
+  background-color: white;
+  border-radius:15px;
+  margin: 1dvh 1dvw;
+  padding: 2dvh 2dvw;
+  border:black solid 1px;
+  height:50dvh;
+  width:32dvw;
+
+}
+/* BIBLIOGRAPHY */
+#wc p{
+  text-indent: 50px;
+  margin-bottom:10px;
+}
 /* 
 #home{
   display:flex;
